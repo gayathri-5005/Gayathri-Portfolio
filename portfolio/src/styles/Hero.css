@@ -1,0 +1,167 @@
+/* ─── Hero.css ───────────────────────────────────────────── */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 6rem 2rem 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Radial glow behind avatar */
+.hero__glow {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(167, 139, 250, 0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Avatar circle */
+.hero__avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #a78bfa, #38bdf8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1.5rem;
+  font-family: 'Playfair Display', serif;
+  box-shadow: 0 0 40px rgba(167, 139, 250, 0.35);
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Name heading */
+.hero__name {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 0.6rem;
+  letter-spacing: -0.01em;
+}
+
+/* Typewriter role line */
+.hero__role {
+  font-size: 1.15rem;
+  color: #a78bfa;
+  font-weight: 500;
+  min-height: 1.8rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.02em;
+}
+
+/* Blinking cursor */
+.hero__cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  background: #a78bfa;
+  margin-left: 2px;
+  vertical-align: middle;
+  animation: blink 1s step-end infinite;
+}
+
+/* Subtitle */
+.hero__sub {
+  color: rgba(232, 234, 246, 0.55);
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+  max-width: 480px;
+  line-height: 1.7;
+}
+
+/* CTA buttons row */
+.hero__btns {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hero__btn-primary {
+  padding: 11px 28px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #a78bfa, #38bdf8);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  font-family: inherit;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+  transition: opacity 0.2s;
+}
+
+.hero__btn-primary:hover {
+  opacity: 0.88;
+}
+
+.hero__btn-outline {
+  padding: 10px 28px;
+  border-radius: 30px;
+  background: transparent;
+  border: 1.5px solid rgba(167, 139, 250, 0.5);
+  color: #a78bfa;
+  font-weight: 600;
+  font-size: 0.9rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.hero__btn-outline:hover {
+  background: rgba(167, 139, 250, 0.08);
+}
+.hero__btn-outline {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Stat chips row */
+.hero__stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 2.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hero__stat-chip {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 10px 20px;
+  text-align: center;
+}
+
+.hero__stat-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  background: linear-gradient(90deg, #a78bfa, #38bdf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero__stat-label {
+  font-size: 0.7rem;
+  color: rgba(232, 234, 246, 0.45);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}

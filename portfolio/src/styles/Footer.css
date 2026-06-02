@@ -1,0 +1,24 @@
+/* ─── Footer.css ─────────────────────────────────────────── */
+
+.footer {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  color: rgba(232, 234, 246, 0.35);
+  font-size: 0.82rem;
+  line-height: 1.8;
+}
+
+.footer__name {
+  background: linear-gradient(90deg, #a78bfa, #38bdf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.footer__copy {
+  margin-top: 8px;
+}

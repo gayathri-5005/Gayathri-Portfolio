@@ -1,0 +1,70 @@
+/* ─── Education.css ──────────────────────────────────────── */
+
+.edu__card {
+  display: flex;
+  gap: 1rem;
+  padding: 1.2rem 1.4rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  margin-bottom: 1rem;
+  align-items: flex-start;
+  transition: border-color 0.2s;
+}
+
+.edu__card:hover {
+  border-color: rgba(167, 139, 250, 0.25);
+}
+
+.edu__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #a78bfa, #38bdf8);
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+
+.edu__body {
+  flex: 1;
+}
+
+.edu__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.edu__degree {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 3px;
+}
+
+.edu__school {
+  color: rgba(232, 234, 246, 0.55);
+  font-size: 0.85rem;
+}
+
+.edu__meta {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.edu__score {
+  background: rgba(56, 189, 248, 0.12);
+  color: #38bdf8;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  display: inline-block;
+}
+
+.edu__year {
+  font-size: 0.75rem;
+  color: rgba(232, 234, 246, 0.35);
+}
